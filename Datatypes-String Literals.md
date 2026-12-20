@@ -9,10 +9,12 @@ To write a Python program to read a string from the user and then print it.
 3. Print the value stored in the variable.
 
 ## 🧾 Program
-<img width="376" height="75" alt="image" src="https://github.com/user-attachments/assets/2f2a4edc-bfc6-4c29-929d-8dff48216bde" />
+<img width="443" height="51" alt="image" src="https://github.com/user-attachments/assets/11a86663-9a6c-4219-a290-bb32fb56c8b3" />
+
 
 ## Output
-<img width="460" height="81" alt="image" src="https://github.com/user-attachments/assets/0c751439-341a-452e-84cd-641d7b01d4c3" />
+<img width="227" height="41" alt="image" src="https://github.com/user-attachments/assets/78e868c9-464d-4d12-bb8d-5f25ede842f0" />
+
 
 
 ## Result
